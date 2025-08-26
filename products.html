@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Produkter</title>
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="logo">
+          <a href="index.html">
+            <img src="logo.png" alt="Enivia logo" />
+          </a>
+        </div>
+        <ul class="nav-links">
+          <li><a href="products.html">Produkter</a></li>
+          <li><a href="about.html">Våre verdier</a></li>
+          <li><a href="about.html">Om oss</a></li>
+          <li><a href="about.html">Våre verdier</a></li>
+        </ul>
+        <a href="cart.html" class="cart-link">
+          <div class="cart">
+            <img src="cart-icon.svg" alt="Handlekurv" />
+          </div>
+        </a>
+      </nav>
+    </header>
+
+    <!--Filtreringskomponent-->
+    <section class="filter-panel">
+      <h2>Filtrer produkter</h2>
+
+      <div class="filter-group">
+        <label for="priceFilter">Pris</label>
+        <select id="priceFilter">
+          <option value="">Alle</option>
+          <option value="0-250">Under 250 kr</option>
+          <option value="251-500">251–500 kr</option>
+          <option value="501-1000">501–1000 kr</option>
+          <option value="1000+">Over 1000 kr</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label for="materialFilter">Materiale</label>
+        <select id="materialFilter">
+          <option value="">Alle</option>
+          <option value="ceramic">Keramikk</option>
+          <option value="wood">Tre</option>
+          <option value="metal">Metall</option>
+          <option value="storage">Oppbevaring</option>
+          <option value="linen">Lin</option>
+        </select>
+      </div>
+      <div class="filter-actions">
+        <button id="resetFilters">Nullstill filtre</button>
+      </div>
+    </section>
+
+    <!--Start produkter HTML-->
+    <main class="main">
+      <section class="products-section">
+        <div class="products-scroll">
+          <!-- Modal, gjenbrukbar -->
+          <div id="productModal" class="modal">
+            <div class="modal-content">
+              <span class="close" onclick="closeModal()">&times;</span>
+              <img id="modalImg" class="modal-img" />
+              <h3 id="modalTitle"></h3>
+              <p id="modalPrice"></p>
+              <p id="modalDesc"></p>
+              <a id="modalLink" class="modal-button">Gå til produkt</a>
+              <button id="addToCartBtn" class="modal-button">
+                Legg til i handlekurven
+              </button>
+            </div>
+          </div>
+          <!--Start produkter -->
+
+          <div
+            class="card"
+            onclick="openModal(this)"
+            data-img="pictures/card1.png"
+            data-title="Stekepanne i keramikk"
+            data-desc="Non-stick og helt uten PFAS."
+            data-link="produkt-side.html"
+            data-price="499"
+            data-material="ceramic"
+          >
+            <img
+              src="pictures/cards/card6.png"
+              alt="Produkt 2"
+              class="card-img"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Stekepanne i keramikk</h3>
+              <p class="card-price">Kr 499</p>
+              <p class="card-desc">Non-stick og helt uten PFAS.</p>
+            </div>
+          </div>
+          <div
+            class="card"
+            onclick="openModal(this)"
+            data-img="pictures/card1.png"
+            data-title="Stekepanne i keramikk"
+            data-desc="Non-stick og helt uten PFAS."
+            data-link="produkt-side.html"
+            data-price="500"
+            data-material="steel"
+          >
+            <img
+              src="pictures/cards/card5.png"
+              alt="Produkt 2"
+              class="card-img"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Stekepanne i keramikk</h3>
+              <p class="card-price">Kr 499</p>
+              <p class="card-desc">Non-stick og helt uten PFAS.</p>
+            </div>
+          </div>
+          <div
+            class="card"
+            onclick="openModal(this)"
+            data-img="pictures/card1.png"
+            data-title="Stekepanne i keramikk"
+            data-desc="Non-stick og helt uten PFAS."
+            data-link="produkt-side.html"
+            data-price="1000"
+            data-material="wood"
+          >
+            <img
+              src="pictures/cards/card7.png"
+              alt="Produkt 2"
+              class="card-img"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Stekepanne i keramikk</h3>
+              <p class="card-price">Kr 499</p>
+              <p class="card-desc">Non-stick og helt uten PFAS.</p>
+            </div>
+          </div>
+          <div
+            class="card"
+            onclick="openModal(this)"
+            data-img="pictures/card1.png"
+            data-title="Stekepanne i keramikk"
+            data-price="Kr 499"
+            data-desc="Non-stick og helt uten PFAS."
+            data-link="produkt-side.html"
+            data-price="1000"
+            data-material="storage"
+          >
+            <img
+              src="pictures/cards/card2.png"
+              alt="Produkt 2"
+              class="card-img"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Stekepanne i keramikk</h3>
+              <p class="card-price">Kr 499</p>
+              <p class="card-desc">Non-stick og helt uten PFAS.</p>
+            </div>
+          </div>
+          <div
+            class="card"
+            onclick="openModal(this)"
+            data-img="pictures/card1.png"
+            data-title="Stekepanne i keramikk"
+            data-price="Kr 499"
+            data-desc="Non-stick og helt uten PFAS."
+            data-link="produkt-side.html"
+            data-price="49"
+            data-material="linen"
+          >
+            <img
+              src="pictures/cards/card3.png"
+              alt="Produkt 2"
+              class="card-img"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Stekepanne i keramikk</h3>
+              <p class="card-price">Kr 499</p>
+              <p class="card-desc">Non-stick og helt uten PFAS.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer"></footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

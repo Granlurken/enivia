@@ -1,0 +1,23 @@
+main h1,
+p {
+  color: #f3ebce;
+}
+
+main h1 {
+  font-size: 480%;
+}
+
+main p {
+  font-size: 140%;
+}
+
+header {
+  padding: 0 120px;
+}
+
+header,
+header * {
+  color: #f3ebce !important;
+  font-size: 110%;
+  padding-top: 2%;
+} /* --- over er ikke best practice, fiks */

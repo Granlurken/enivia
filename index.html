@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Enivia</title>
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="logo">
+          <a href="index.html">
+            <img src="logo.png" alt="Enivia logo" />
+          </a>
+        </div>
+        <ul class="nav-links">
+          <li><a href="products.html">Produkter</a></li>
+          <li><a href="about.html">Våre verdier</a></li>
+          <li><a href="about.html">Om oss</a></li>
+          <li><a href="about.html">Våre verdier</a></li>
+        </ul>
+        <a href="cart.html" class="cart-link">
+          <div class="cart">
+            <img src="cart-icon.svg" alt="Handlekurv" />
+          </div>
+        </a>
+      </nav>
+    </header>
+
+    <main class="main">
+      <section class="intro">
+        <h1 class="introTitle">
+          Rent kjøkken - <br />
+          ren fremtid
+        </h1>
+        <p class="introTxt">
+          Våre produkter er trygge, bærekraftige og designet for å ta vare på
+          helsen din - og planeten
+        </p>
+        <a href="products.html" class="c2a-button">Se mer</a>
+      </section>
+
+      <!--Seksjon for formatering, la stå-->
+
+      <section class="products-section">
+        <h2 class="underTitle">Våre bestselgere</h2>
+        <div class="products-scroll">
+          <!-- Modal, gjenbrukbar -->
+          <div id="productModal" class="modal">
+            <div class="modal-content">
+              <span class="close" onclick="closeModal()">&times;</span>
+              <img id="modalImg" class="modal-img" />
+              <h3 id="modalTitle"></h3>
+              <p id="modalPrice"></p>
+              <p id="modalDesc"></p>
+              <a id="modalLink" class="modal-button">Gå til produkt</a>
+              <button id="addToCartBtn" class="modal-button">
+                Legg til i handlekurven
+              </button>
+            </div>
+          </div>
+
+          <!--produktkort del 1 start, modal 1-->
+          <div
+            class="card"
+            onclick="openModal(this)"
+            data-img="pictures/card1.png"
+            data-title="Kjele i støpejern"
+            data-price="Kr 499"
+            data-price-num="499"
+            data-desc="Non-stick og helt uten PFAS."
+            data-link="pot-castIron"
+          >
+            <img
+              src="pictures/cards/card5.png"
+              alt="Produkt 2"
+              class="card-img"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Kjele i støpejern</h3>
+              <p class="card-price">Kr 499</p>
+              <p class="card-desc">Non-stick og helt uten PFAS.</p>
+            </div>
+          </div>
+
+          <div
+            class="card"
+            onclick="openModal(this)"
+            data-img="pictures/card1.png"
+            data-title="Matboks i rustfritt stål"
+            data-price-num="499"
+            data-price="Kr 499"
+            data-desc="Non-stick og helt uten PFAS."
+            data-link="lunchBox-steel"
+          >
+            <img
+              src="pictures/cards/card2.png"
+              alt="Produkt 2"
+              class="card-img"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Matboks i rustfritt stål</h3>
+              <p class="card-price">Kr 99</p>
+              <p class="card-desc">Non-stick og helt uten PFAS.</p>
+            </div>
+          </div>
+          <div
+            class="card"
+            onclick="openModal(this)"
+            data-img="pictures/card1.png"
+            data-title="Kjøkkenklut av organsik lin"
+            data-price="Kr 499"
+            data-price-num="499"
+            data-desc="Non-stick og helt uten PFAS."
+            data-link="teaTowel-linen"
+          >
+            <img
+              src="pictures/cards/card3.png"
+              alt="Produkt 2"
+              class="card-img"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Kjøkkenklut av organsik lin</h3>
+              <p class="card-price">Kr 49</p>
+              <p class="card-desc">Non-stick og helt uten PFAS.</p>
+            </div>
+          </div>
+          <div
+            class="card"
+            onclick="openModal(this)"
+            data-img="pictures/card1.png"
+            data-title="Stekepanne i keramikk"
+            data-price="Kr 499"
+            data-desc="Non-stick og helt uten PFAS."
+            data-link="produkt-side.html"
+          >
+            <img
+              src="pictures/cards/card4.png"
+              alt="Produkt 2"
+              class="card-img"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Stekepanne i keramikk</h3>
+              <p class="card-price">Kr 499</p>
+              <p class="card-desc">Non-stick og helt uten PFAS.</p>
+            </div>
+          </div>
+          <div
+            class="card"
+            onclick="openModal(this)"
+            data-img="pictures/card1.png"
+            data-title="Stekepanne i keramikk"
+            data-price="Kr 499"
+            data-desc="Non-stick og helt uten PFAS."
+            data-link="produkt-side.html"
+          >
+            <img
+              src="pictures/cards/card6.png"
+              alt="Produkt 2"
+              class="card-img"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Stekepanne i keramikk</h3>
+              <p class="card-price">Kr 499</p>
+              <p class="card-desc">Non-stick og helt uten PFAS.</p>
+            </div>
+          </div>
+          <div
+            class="card"
+            onclick="openModal(this)"
+            data-img="pictures/card1.png"
+            data-title="Stekepanne i keramikk"
+            data-price="Kr 499"
+            data-desc="Non-stick og helt uten PFAS."
+            data-link="produkt-side.html"
+          >
+            <img
+              src="pictures/cards/card7.png"
+              alt="Produkt 2"
+              class="card-img"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Stekepanne i keramikk</h3>
+              <p class="card-price">Kr 499</p>
+              <p class="card-desc">Non-stick og helt uten PFAS.</p>
+            </div>
+          </div>
+          <div
+            class="card"
+            onclick="openModal(this)"
+            data-img="pictures/card1.png"
+            data-title="Stekepanne i keramikk"
+            data-price="Kr 499"
+            data-desc="Non-stick og helt uten PFAS."
+            data-link="produkt-side.html"
+          >
+            <img
+              src="pictures/cards/card8.png"
+              alt="Produkt 2"
+              class="card-img"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Stekepanne i keramikk</h3>
+              <p class="card-price">Kr 499</p>
+              <p class="card-desc">Non-stick og helt uten PFAS.</p>
+            </div>
+          </div>
+
+          <div
+            class="card"
+            onclick="openModal(this)"
+            data-img="pictures/card1.png"
+            data-title="Stekepanne i keramikk"
+            data-price="Kr 499"
+            data-desc="Non-stick og helt uten PFAS."
+            data-link="produkt-side.html"
+          >
+            <img src="pictures/card1.png" alt="Produkt 2" class="card-img" />
+            <div class="card-content">
+              <h3 class="card-title">Stekepanne i keramikk</h3>
+              <p class="card-price">Kr 499</p>
+              <p class="card-desc">Non-stick og helt uten PFAS.</p>
+            </div>
+          </div>
+        </div>
+
+        <!--kampanje 1 start-->
+        <section class="4SplitSection">
+          <h2 class="underTitle">Kampanjer</h2>
+          <div class="kampanje-grid">
+            <a href="products.html?material=ceramic" class="kampanje-card">
+              <img src="pictures/c1.png" alt="Kampanje 1 – Sommerstil" />
+              <figcaption>Keramikkprodukter – 30% rabatt</figcaption>
+            </a>
+
+            <a href="products.html?material=storage" class="kampanje-card">
+              <img
+                src="pictures/FMCBJR500_10.jpg"
+                alt="Kampanje 2 – Kjøkkenfavoritter"
+              />
+              <figcaption>Oppbevaring – 20% rabatt</figcaption>
+            </a>
+
+            <a href="products.html?material=linen" class="kampanje-card">
+              <img src="pictures/linen.jpg" alt="Kampanje 3 – Hageglede" />
+              <figcaption>Alt av lin – 15% rabatt</figcaption>
+            </a>
+
+            <a href="kampanje4.html" class="kampanje-card">
+              <img src="pictures/c4.png" alt="Kampanje 4 – Teknologi" />
+              <figcaption>Naturlige vaskeprodukter – 25% rabatt</figcaption>
+            </a>
+          </div>
+        </section>
+        <!--kampanje 1 slutt-->
+
+        <h2 class="underTitle">Flere produkter</h2>
+
+        <div class="products-scroll">
+          <!--flere kort del 2 start-->
+
+          <div
+            class="card"
+            onclick="openModal(this)"
+            data-img="pictures/card1.png"
+            data-title="Stekepanne i keramikk"
+            data-price="Kr 499"
+            data-desc="Non-stick og helt uten PFAS."
+            data-link="produkt-side.html"
+          >
+            <img
+              src="pictures/cards/card5.png"
+              alt="Produkt 2"
+              class="card-img"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Stekepanne i keramikk</h3>
+              <p class="card-price">Kr 499</p>
+              <p class="card-desc">Non-stick og helt uten PFAS.</p>
+            </div>
+          </div>
+          <div
+            class="card"
+            onclick="openModal(this)"
+            data-img="pictures/card1.png"
+            data-title="Stekepanne i keramikk"
+            data-price="Kr 499"
+            data-desc="Non-stick og helt uten PFAS."
+            data-link="produkt-side.html"
+          >
+            <img
+              src="pictures/cards/card5.png"
+              alt="Produkt 2"
+              class="card-img"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Stekepanne i keramikk</h3>
+              <p class="card-price">Kr 499</p>
+              <p class="card-desc">Non-stick og helt uten PFAS.</p>
+            </div>
+          </div>
+          <div
+            class="card"
+            onclick="openModal(this)"
+            data-img="pictures/card1.png"
+            data-title="Stekepanne i keramikk"
+            data-price="Kr 499"
+            data-desc="Non-stick og helt uten PFAS."
+            data-link="produkt-side.html"
+          >
+            <img
+              src="pictures/cards/card5.png"
+              alt="Produkt 2"
+              class="card-img"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Stekepanne i keramikk</h3>
+              <p class="card-price">Kr 499</p>
+              <p class="card-desc">Non-stick og helt uten PFAS.</p>
+            </div>
+          </div>
+          <div
+            class="card"
+            onclick="openModal(this)"
+            data-img="pictures/card1.png"
+            data-title="Stekepanne i keramikk"
+            data-price="Kr 499"
+            data-desc="Non-stick og helt uten PFAS."
+            data-link="produkt-side.html"
+          >
+            <img
+              src="pictures/cards/card5.png"
+              alt="Produkt 2"
+              class="card-img"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Stekepanne i keramikk</h3>
+              <p class="card-price">Kr 499</p>
+              <p class="card-desc">Non-stick og helt uten PFAS.</p>
+            </div>
+          </div>
+          <div
+            class="card"
+            onclick="openModal(this)"
+            data-img="pictures/card1.png"
+            data-title="Stekepanne i keramikk"
+            data-price="Kr 499"
+            data-desc="Non-stick og helt uten PFAS."
+            data-link="produkt-side.html"
+          >
+            <img
+              src="pictures/cards/card5.png"
+              alt="Produkt 2"
+              class="card-img"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Stekepanne i keramikk</h3>
+              <p class="card-price">Kr 499</p>
+              <p class="card-desc">Non-stick og helt uten PFAS.</p>
+            </div>
+          </div>
+          <div
+            class="card"
+            onclick="openModal(this)"
+            data-img="pictures/card1.png"
+            data-title="Stekepanne i keramikk"
+            data-price="Kr 499"
+            data-desc="Non-stick og helt uten PFAS."
+            data-link="produkt-side.html"
+          >
+            <img
+              src="pictures/cards/card5.png"
+              alt="Produkt 2"
+              class="card-img"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Stekepanne i keramikk</h3>
+              <p class="card-price">Kr 499</p>
+              <p class="card-desc">Non-stick og helt uten PFAS.</p>
+            </div>
+          </div>
+          <div
+            class="card"
+            onclick="openModal(this)"
+            data-img="pictures/card1.png"
+            data-title="Stekepanne i keramikk"
+            data-price="Kr 499"
+            data-desc="Non-stick og helt uten PFAS."
+            data-link="produkt-side.html"
+          >
+            <img
+              src="pictures/cards/card5.png"
+              alt="Produkt 2"
+              class="card-img"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Stekepanne i keramikk</h3>
+              <p class="card-price">Kr 499</p>
+              <p class="card-desc">Non-stick og helt uten PFAS.</p>
+            </div>
+          </div>
+          <div
+            class="card"
+            onclick="openModal(this)"
+            data-img="pictures/card1.png"
+            data-title="Stekepanne i keramikk"
+            data-price="Kr 499"
+            data-desc="Non-stick og helt uten PFAS."
+            data-link="produkt-side.html"
+          >
+            <img
+              src="pictures/cards/card5.png"
+              alt="Produkt 2"
+              class="card-img"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Stekepanne i keramikk</h3>
+              <p class="card-price">Kr 499</p>
+              <p class="card-desc">Non-stick og helt uten PFAS.</p>
+            </div>
+          </div>
+          <div
+            class="card"
+            onclick="openModal(this)"
+            data-img="pictures/card1.png"
+            data-title="Stekepanne i keramikk"
+            data-price="Kr 499"
+            data-desc="Non-stick og helt uten PFAS."
+            data-link="produkt-side.html"
+          >
+            <img
+              src="pictures/cards/card5.png"
+              alt="Produkt 2"
+              class="card-img"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Stekepanne i keramikk</h3>
+              <p class="card-price">Kr 499</p>
+              <p class="card-desc">Non-stick og helt uten PFAS.</p>
+            </div>
+          </div>
+        </div>
+        <div class="products-scroll">
+          <div
+            class="card"
+            onclick="openModal(this)"
+            data-img="pictures/card1.png"
+            data-title="Stekepanne i keramikk"
+            data-price="Kr 499"
+            data-desc="Non-stick og helt uten PFAS."
+            data-link="produkt-side.html"
+          >
+            <img
+              src="pictures/cards/card5.png"
+              alt="Produkt 2"
+              class="card-img"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Stekepanne i keramikk</h3>
+              <p class="card-price">Kr 499</p>
+              <p class="card-desc">Non-stick og helt uten PFAS.</p>
+            </div>
+          </div>
+          <!--flere kort del 2 slutt-->
+          <!--flere kort del 2 start-->
+
+          <div
+            class="card"
+            onclick="openModal(this)"
+            data-img="pictures/card1.png"
+            data-title="Stekepanne i keramikk"
+            data-price="Kr 499"
+            data-desc="Non-stick og helt uten PFAS."
+            data-link="produkt-side.html"
+          >
+            <img
+              src="pictures/cards/card5.png"
+              alt="Produkt 2"
+              class="card-img"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Stekepanne i keramikk</h3>
+              <p class="card-price">Kr 499</p>
+              <p class="card-desc">Non-stick og helt uten PFAS.</p>
+            </div>
+          </div>
+          <div
+            class="card"
+            onclick="openModal(this)"
+            data-img="pictures/card1.png"
+            data-title="Stekepanne i keramikk"
+            data-price="Kr 499"
+            data-desc="Non-stick og helt uten PFAS."
+            data-link="produkt-side.html"
+          >
+            <img
+              src="pictures/cards/card5.png"
+              alt="Produkt 2"
+              class="card-img"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Stekepanne i keramikk</h3>
+              <p class="card-price">Kr 499</p>
+              <p class="card-desc">Non-stick og helt uten PFAS.</p>
+            </div>
+          </div>
+          <div
+            class="card"
+            onclick="openModal(this)"
+            data-img="pictures/card1.png"
+            data-title="Stekepanne i keramikk"
+            data-price="Kr 499"
+            data-desc="Non-stick og helt uten PFAS."
+            data-link="produkt-side.html"
+          >
+            <img
+              src="pictures/cards/card5.png"
+              alt="Produkt 2"
+              class="card-img"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Stekepanne i keramikk</h3>
+              <p class="card-price">Kr 499</p>
+              <p class="card-desc">Non-stick og helt uten PFAS.</p>
+            </div>
+          </div>
+          <div
+            class="card"
+            onclick="openModal(this)"
+            data-img="pictures/card1.png"
+            data-title="Stekepanne i keramikk"
+            data-price="Kr 499"
+            data-desc="Non-stick og helt uten PFAS."
+            data-link="produkt-side.html"
+          >
+            <img
+              src="pictures/cards/card5.png"
+              alt="Produkt 2"
+              class="card-img"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Stekepanne i keramikk</h3>
+              <p class="card-price">Kr 499</p>
+              <p class="card-desc">Non-stick og helt uten PFAS.</p>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="pictures/cards/card5.png"
+              alt="Produkt 2"
+              class="card-img"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Stekepanne i keramikk</h3>
+              <p class="card-price">Kr 499</p>
+              <p class="card-desc">Non-stick og helt uten PFAS.</p>
+            </div>
+          </div>
+          <div
+            class="card"
+            onclick="openModal(this)"
+            data-img="pictures/card1.png"
+            data-title="Stekepanne i keramikk"
+            data-price="Kr 499"
+            data-desc="Non-stick og helt uten PFAS."
+            data-link="produkt-side.html"
+          >
+            <img
+              src="pictures/cards/card5.png"
+              alt="Produkt 2"
+              class="card-img"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Stekepanne i keramikk</h3>
+              <p class="card-price">Kr 499</p>
+              <p class="card-desc">Non-stick og helt uten PFAS.</p>
+            </div>
+          </div>
+          <div
+            class="card"
+            onclick="openModal(this)"
+            data-img="pictures/card1.png"
+            data-title="Stekepanne i keramikk"
+            data-price="Kr 499"
+            data-desc="Non-stick og helt uten PFAS."
+            data-link="produkt-side.html"
+          >
+            <img
+              src="pictures/cards/card5.png"
+              alt="Produkt 2"
+              class="card-img"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Stekepanne i keramikk</h3>
+              <p class="card-price">Kr 499</p>
+              <p class="card-desc">Non-stick og helt uten PFAS.</p>
+            </div>
+          </div>
+          <div
+            class="card"
+            onclick="openModal(this)"
+            data-img="pictures/card1.png"
+            data-title="Stekepanne i keramikk"
+            data-price="Kr 499"
+            data-desc="Non-stick og helt uten PFAS."
+            data-link="produkt-side.html"
+          >
+            <img
+              src="pictures/cards/card5.png"
+              alt="Produkt 2"
+              class="card-img"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Stekepanne i keramikk</h3>
+              <p class="card-price">Kr 499</p>
+              <p class="card-desc">Non-stick og helt uten PFAS.</p>
+            </div>
+          </div>
+        </div>
+        <!--flere kort del 2 slutt-->
+
+        <!--kampanje del 2 start-->
+
+        <section class="4SplitSection">
+          <h2 class="underTitle">Kampanjer</h2>
+
+          <div class="kampanje-grid">
+            <a href="https://www.matprat.no/" class="kampanje-card">
+              <img src="pictures/c1.png" alt="Kampanje 3 – Hageglede" />
+              <figcaption>Oppskrifter</figcaption>
+            </a>
+
+            <a href="about.html" class="kampanje-card">
+              <img
+                src="pictures/360_F_448362884_xUObXsTgHA2HFOg4dUZCQd9VHztEbHYG.jpg"
+                alt="Kampanje 3 – Hageglede"
+              />
+              <figcaption>Litt om oss</figcaption>
+            </a>
+
+            <a href="about.html" class="kampanje-card">
+              <img
+                src="pictures/Blacksmith_plus_2_1412x.jpg"
+                alt="Kampanje 3 – Hageglede"
+              />
+              <figcaption>Produktgaranti</figcaption>
+            </a>
+
+            <a href="about.html" class="kampanje-card">
+              <img src="pictures/c4.png" alt="Kampanje 3 – Hageglede" />
+              <figcaption>Bli en del av gjengen!</figcaption>
+            </a>
+          </div>
+        </section>
+        <!--kampanje del 2 slutt-->
+      </section>
+    </main>
+    <footer class="footer"></footer>
+    <script src="script.js"></script>
+  </body>
+</html>
